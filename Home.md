@@ -16,7 +16,7 @@ Whenever the data item _data_ provided by service _service_ changes, the content
 
 #### Two-way binding helper element 
 
-The *d1-data* custom HTML element is provided to allow binding between server-side data and Polymer properties
+The `<d1-data>` custom HTML element is provided to allow binding between server-side data and Polymer properties
 ````html
 <d1-data value={{polymerProperty}}>(((service.data)))</d1-data>
 ````
