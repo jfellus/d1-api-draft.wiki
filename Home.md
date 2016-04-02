@@ -70,3 +70,9 @@ Media streams are handled using the same syntax as primitive bindings.
 
 These custom elements define a declarative front-end to D3 charts functionalities. Data is provided by the server from a subcription (either simply through the WebSocket or via a RTC channel)
 This allow a purely-declarative description of charts and their connection with data. This is a major difference with D3, where binding and SVG elements are created by hand using imperative javascript code (poor readability).
+
+````html
+<d1-graph data=(((service.object)))>
+</d1-graph>
+````
+This element displays a graph, whose node and link sets are obtained from the server's _service.object_ variable. 
