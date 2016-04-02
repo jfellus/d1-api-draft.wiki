@@ -1,1 +1,3 @@
-Welcome to the d1-api-draft wiki!
+# D1 data-bindings syntax proposals
+
+
