@@ -1,6 +1,6 @@
 # D1 data-bindings syntax proposals
 
-[[!https://github.com/jfellus/d1-api-draft/blob/master/d1/d1.svg]]
+[[https://github.com/jfellus/d1-api-draft/blob/master/d1/d1.svg|alt=d1]]
 
 ## Primitive data-bindings
 
