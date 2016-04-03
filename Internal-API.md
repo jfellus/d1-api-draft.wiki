@@ -29,6 +29,8 @@ d1.bindHTML(element, serviceFunc, opts) // Bind a server-side data item to the H
 d1.bindAttr(element, attr, serviceFunc, opts) // Bind a server-side data item to the given attribute of the given element (setAttribute)
 ````
 
+#### Model operation (controller calls)
+
 ````js
 d1.watch(serviceFunc, cbData, cbError) // cbData gets notified when the service-side data item changes
 d1.set(serviceFunc, val) // Sets the value of the given server-side data item with value val (return a Promise)
