@@ -2,6 +2,17 @@
 
 [[https://github.com/jfellus/d1-api-draft/blob/master/d1.png]]
 
+
+## The 10 commitments
+
+1. WebApps shouldn't care of whether the data pass through a WebSocket, an RTC connection, a subcription or a request... this must be handled automatically !
+2. Controller code on the server-side must be kept minimal (error prone) and generic (evolutivity). Effort must only be put on Model (via the ORM part) and View (Webcomponents on the client side)
+3. Data from the server must be directly bindable to Polymer properties or textnodes.
+4. Enforce use of declarative syntax, even for creating graph, chart and interactive components. D3 is just a functional beauty, but reading its imperative code is a real nightmare !
+5. Data channels must be type-agnostic whenever possible (we must consider very generic types, such as "image", "user", "video", "n-dimensional vector stream (_e.g._ neurons)", etc... rather than specific and duplicated accessors for every stuff.
+
+
+
 ## Primitive data-bindings
 
 #### Downstream data-binding
