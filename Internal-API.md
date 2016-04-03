@@ -1,5 +1,7 @@
 # Internal API
 
+## Client side
+
 #### Connection to server
 
 ````js
@@ -32,10 +34,5 @@ d1.watch(serviceFunc, cbData, cbError) // cbData gets notified when the service-
 d1.set(serviceFunc, val) // Sets the value of the given server-side data item with value val (return a Promise)
 d1.get(serviceFunc) // Gets the value of the given server-side data item (return a Promise with the value)
 d1.add(serviceFunc, val) // Add a data item to the given service's model with value val (return a Promise)
-````
-
-##### ORM queries
-
-````js
-d1.select(
+d1.remove(serviceFunc, where) // Remove the given data item from the given service's model
 ````
